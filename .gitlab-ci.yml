@@ -20,6 +20,11 @@ Build Demo Bundle (aarch64):
   variables:
     TQEM_MACHINE: em-aarch64
 
+Build Demo Bundle SBOM (aarch64):
+  extends: .build-bundle-sbom
+  variables:
+    TQEM_MACHINE: em-aarch64
+
 Gitleaks:
   extends: .gitleaks
 
