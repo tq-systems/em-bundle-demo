@@ -16,13 +16,13 @@ apps:
     version: '2.1.2'
 
   devel:
-    arch: 'all'
     version: '4.0.2'
 
   json:
     version: '3.0.8'
 
   smart-meter:
+    arch: 'all'
     version: '3.3.2'
 
   # ui-container is replaced with its locally built open source variant (see below)
