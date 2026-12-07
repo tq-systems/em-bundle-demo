@@ -25,6 +25,12 @@ Build Demo Bundle SBOM (aarch64):
   variables:
     TQEM_MACHINE: em-aarch64
 
+Demo Bundle CVE Report (aarch64):
+  extends: .bundle-cve-report
+  needs: ["Build Demo Bundle SBOM (aarch64)"]
+  variables:
+    TQEM_MACHINE: em-aarch64
+
 Gitleaks:
   extends: .gitleaks
 
