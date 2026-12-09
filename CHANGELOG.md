@@ -1,3 +1,9 @@
+## [1.2.0] - 2026-12-09
+### Added
+- Makefile: TQEM_SBOM_CONTACT_EMAIL, TQEM_SBOM_MANUFACTURER and TQEM_SBOM_MANUFACTURER_URL name
+  TQ-Systems as the maker of this bundle; a bundle built from this one as a template overrides them
+- ci: a vulnerability report for the bundle SBOM, next to the SBOM in deploy/doc
+
 ## [1.1.0] - 2026-12-02
 ### Changed
 - demo-devel.yml: apps from the package server updated to access-token 2.1.2, devel 4.0.2,
